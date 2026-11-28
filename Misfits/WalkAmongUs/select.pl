@@ -5,7 +5,6 @@ use warnings;
 srand(time());
 
 my @songsToDo = qw(
-02-ITurnedInToAMartian
 03-AllHellBreaksLoose
 04-Vampira
 05-NikeAGoGo
@@ -22,6 +21,7 @@ my @songsToDo = qw(
 
 my @songsDone = qw(
 01-20Eyes
+02-ITurnedInToAMartian
 );
 
 
