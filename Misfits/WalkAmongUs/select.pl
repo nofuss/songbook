@@ -13,7 +13,6 @@ my @songsToDo = qw(
 08-NightOfTheLivingDead
 09-Skulls
 10-ViolentWorld
-13-Braineaters
 );
 
 
@@ -22,6 +21,7 @@ my @songsDone = qw(
 05-NikeAGoGo
 11-DevilsWhorehouse
 12-AstroZombies
+13-Braineaters
 );
 
 
