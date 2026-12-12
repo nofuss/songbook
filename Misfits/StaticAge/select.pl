@@ -9,7 +9,6 @@ my @songsToDo = qw(
 12-Attitude
 13-Bullet
 14-ThemeForAJackal
-15-She
 16-SpinalRemains
 17-InTheDoorway
 );
@@ -25,6 +24,7 @@ my @songsDone = qw(
 08-TeenagersFromMars
 09-ComeBack
 10-Angelfuck
+15-She
 );
 
 
