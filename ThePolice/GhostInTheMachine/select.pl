@@ -5,7 +5,6 @@ use warnings;
 my @songsToDo = qw(
 02-EveryLittleThingSheDoesIsMagic
 04-HungryForYou
-05-DemolitionMan
 06-TooMuchInformation
 07-RehumanizeYourself
 08-OneWorld
@@ -17,6 +16,7 @@ my @songsToDo = qw(
 my @songsDone = qw(
 01-SpiritsInTheMaterialWorld
 03-InvisibleSun
+05-DemolitionMan
 );
 
 #for my $song (@songsToDo) {
