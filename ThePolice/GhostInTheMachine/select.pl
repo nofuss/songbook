@@ -8,7 +8,6 @@ my @songsToDo = qw(
 06-TooMuchInformation
 07-RehumanizeYourself
 08-OneWorld
-09-Omegaman
 10-SecretJourney
 11-Darkness
 );
@@ -17,6 +16,7 @@ my @songsDone = qw(
 01-SpiritsInTheMaterialWorld
 03-InvisibleSun
 05-DemolitionMan
+09-Omegaman
 );
 
 #for my $song (@songsToDo) {
