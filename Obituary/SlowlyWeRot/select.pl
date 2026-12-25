@@ -6,10 +6,6 @@ use warnings;
 srand(time());
 
 my @songsToDo = qw(
-01-InternalBleeding
-02-GodlyBeings
-03-TilDeath
-04-SlowlyWeRot
 05-ImmortalVisions
 06-GatesToHell
 07-WordsOfEvil
@@ -20,8 +16,11 @@ my @songsToDo = qw(
 12-Stinkupuss
 );
 
-my @songsDone = (
-
+my @songsDone = qw(
+01-InternalBleeding
+02-GodlyBeings
+03-TilDeath
+04-SlowlyWeRot
 );
 
 #for my $song (@songsToDo) {
