@@ -3,12 +3,11 @@ use strict;
 use warnings;
 
 my @songsToDo = qw(
-05-KneelBeforeMe
 08-TurnedToStone
 10-TenThousandWaysToDie
 );
 
-my @songsDone = qw(
+my @songsDoneOnce = qw(
 01-Brave
 02-SentenceDay
 03-ALessonInVengeance
@@ -17,6 +16,11 @@ my @songsDone = qw(
 07-Betrayed
 09-StraightToHell
 11-NoHope
+);
+
+my @songsDone = qw(
+05-KneelBeforeMe
+
 );
 
 #for my $dir (@songsToDo) {
